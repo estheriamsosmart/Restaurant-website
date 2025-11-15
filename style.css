@@ -1,0 +1,13 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: wheat;
+}
+.navbar
+{
+    background-color: indianred;
+}
+.navbar-brand
+{
+font-size: 40px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
