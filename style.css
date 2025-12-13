@@ -11,3 +11,18 @@ body{
 font-size: 40px;
 font-family: Georgia, 'Times New Roman', Times, serif;
 }
+.carousel img{
+    height: 500px;
+ object-fit:cover;
+}
+.hero{
+height:30vh;
+display:flex;
+align-items:center;
+justify-content:center;
+color:red;
+text-align:center;
+}
+.hero h1{
+    font-weight:bold
+}
