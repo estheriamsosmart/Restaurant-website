@@ -33,7 +33,15 @@ footer{
     margin-top: 15px;
     text-align: center;
 }
-#demo
+/* #demo
 {
     height: 420px;
+} */
+#hi
+{
+ margin-left:50px;
+}
+.card
+{
+    height: 300px;
 }
